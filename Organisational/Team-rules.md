@@ -5,7 +5,7 @@
 When create a branch use the following convention.
 id_item-name the comes from Trello and the item-name is the feature name from Trello with the space replaced by dashes.
 
-# Git workflow
+## Git workflow
 
 In order to provide quality control to the Smart Teddy project the four-eyes princple is used by using 'pull instead of push' method in Git. Where pull-requests are used to provide a feedback in GitHub. For uploading code in GitHub the following workflow is provided.
 
@@ -14,7 +14,7 @@ In order to provide quality control to the Smart Teddy project the four-eyes pri
 Copying the Smart Teddy project from the online GitHub server to your Personal Computer File Directory that you are currently in.
 
 1. Open a terminal
-2. git clone https://github.com/hwpvanholsteijn/Smartteddy.git
+2. git clone <https://github.com/smart-teddy-project-hhs/SmartTeddy.git>
 
 ## Pulling current work
 
@@ -39,11 +39,11 @@ To make the changes concrete in your PC you will need to 'commit' that your chan
 2. git add . (add all the changed files a new commit)
 3. git commit -m "message of upload"
 
-## Upload 
+## Upload
 
 When your are glad with the changes made in the branch code copy, then you will need to set the new changes from master onto your own PC branch.
 
-1. git checkout master 
+1. git checkout master
 2. git pull
 3. git checkout __branchname__
 4. git rebase master  (Sets the current code from stable on your code)
@@ -51,7 +51,7 @@ When your are glad with the changes made in the branch code copy, then you will 
 
 ## Pull-request review
 
-Now that your code is GitHub after the upload you can ask a college for review. 
+Now that your code is GitHub after the upload you can ask a college for review.
 
 1. Go to [Github](https://github.com) and sign-in
 2. Navigate to the Smart Teddy project
